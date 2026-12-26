@@ -1,5 +1,7 @@
 # JQuic
 ![logo](logo.png) <br>
+> **This project is no longer maintained.** It was written in 2021 for QUIC drafts and ships library binaries from that time. Please do not use it for anything exposed to the internet.
+
 Quic in Java using [lsquic](https://github.com/litespeedtech/lsquic).
 * Http Servers
 * Http Clients
